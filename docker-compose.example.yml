@@ -1,0 +1,25 @@
+services:
+  zerotier:
+    image: dgcosenza/zerotier:latest
+    container_name: zerotier
+    restart: unless-stopped
+    network_mode: host
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_ADMIN
+    security_opt:
+      - no-new-privileges:true
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      TZ: "Etc/UTC"
+      # Comma- or space-separated 16-hex ZeroTier network IDs to join automatically on boot
+      ZEROTIER_NETWORKS: ""
+      # Optional UDP/control-plane port override (default: 9993)
+      ZEROTIER_PORT: ""
+    volumes:
+      - zerotier_data:/var/lib/zerotier-one
+
+volumes:
+  zerotier_data:
