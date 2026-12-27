@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/zerotier` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [1.16.2] - 2026-12-27
+
+### Automated Daily Build
+- Verified components: ZeroTier One `1.16.2`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (19 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/zerotier@sha256:305d2da690e1e472f9d03749b130bb369a6848d91fc411cc6f897baea21e22c0` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.16.2] - 2026-12-26
 
 ### Automated Daily Build
