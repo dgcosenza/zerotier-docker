@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Networking, DNS & VPN):** Software-defined virtual LAN and peer-to-peer mesh VPN daemon (ZeroTier One) that connects distributed servers and devices over an encrypted layer-2 network.
+
 A hardened, source-built, multi-arch **Debian 13 (`trixie-slim`)** container image of [ZeroTier One](https://github.com/zerotier/ZeroTierOne) (`zerotier-one`, `zerotier-cli`, and `zerotier-idtool`) for encrypted Layer 2 virtual Ethernet VPN networking. Compiled cleanly from verified upstream C++ source (`ZT_SSO_SUPPORTED=0`) with compilers excluded from the flattened runtime stage. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/zerotier`](https://hub.docker.com/r/dgcosenza/zerotier)
