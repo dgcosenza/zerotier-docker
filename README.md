@@ -61,10 +61,10 @@ A hardened, source-built, multi-arch **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 36.3 MB, arm64: 36.9 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/zerotier@sha256:bbbaf8823605d27a41223baf2d157a4cb475895e6116208d41c7a9c1730140f8` |
-| GHCR mirror | `ghcr.io/dgcosenza/zerotier@sha256:bbbaf8823605d27a41223baf2d157a4cb475895e6116208d41c7a9c1730140f8` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zerotier@sha256:bbbaf8823605d27a41223baf2d157a4cb475895e6116208d41c7a9c1730140f8` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/zerotier@sha256:448a7e6f0c90bde0bce46c19ac6251a421be61cd3b7105041fa086635cfe187f` |
+| GHCR mirror | `ghcr.io/dgcosenza/zerotier@sha256:448a7e6f0c90bde0bce46c19ac6251a421be61cd3b7105041fa086635cfe187f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zerotier@sha256:448a7e6f0c90bde0bce46c19ac6251a421be61cd3b7105041fa086635cfe187f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (20 upstream-unfixed) |
 
